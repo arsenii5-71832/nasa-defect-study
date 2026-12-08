@@ -1,0 +1,4 @@
+test,iterations,seed,observed_coef_vg,placebo_coef_mean,placebo_coef_sd,placebo_coef_q2.5,placebo_coef_q97.5,p_value,p_value_one_sided,passed,interpretation
+Permutation test (v(G) shuffled),1000,42,-0.004578947706753373,1.1191511517407431e-05,0.000837673679075766,-0.001346717405197929,0.001905002005559063,0.000999000999000999,1.0,True,passed = справжній β(v(G)) виходить за межі нульового розподілу
+"Random noise feature N(0,1) in M3",1,42,-0.004655736213581353,0.006466867551432702,0.006141505202559493,,,0.29235124782272726,,True,passed = шум НЕ значущий; β(v(G)) не змінюється від додавання шуму
+Random noise feature: false-positive rate over 1000 draws,1000,42,,,,,,0.05,,True,p_value тут = частка p<0.05 серед 1000 шумових предикторів (очікувано ≈ 0.05; перевірка калібрування HC3)

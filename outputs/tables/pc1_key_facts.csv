@@ -1,0 +1,16 @@
+,value
+N,1109.0
+n_defective,77.0
+defect_rate_pct,6.94
+vg_median,3.0
+vg_mean,5.51
+vg_max,136.0
+vg_skew,6.41
+loc_skew,7.56
+share_vg_gt_10_pct,11.5
+rate_vg_gt_10_pct,15.7
+rate_vg_le_10_pct,5.8
+spearman_vg_loc,0.798
+pearson_vg_loc,0.864
+spearman_vg_defects,0.121
+spearman_loc_defects,0.182

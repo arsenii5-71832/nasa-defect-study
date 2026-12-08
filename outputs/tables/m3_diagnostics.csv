@@ -1,0 +1,8 @@
+,value
+Breusch-Pagan LM,46.659926127430715
+Breusch-Pagan p,2.1873170288531237e-08
+share fitted < 0,0.026149684400360685
+share fitted > 1,0.0018034265103697023
+max Cook's D,0.24909932350041653
+n Cook's D > 4/N,63.0
+Jarque-Bera p (residuals),0.0

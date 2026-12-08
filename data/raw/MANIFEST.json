@@ -1,0 +1,15 @@
+{
+  "pc1": {
+    "openml_data_id": 1068,
+    "file": "pc1_raw.csv",
+    "sha256": "cb0d206ca094abc43b7668acf5041e7beb62510eccf7bc418fc9c3fe0e9903d5",
+    "url": "https://www.openml.org/d/1068"
+  },
+  "pc3": {
+    "openml_data_id": 1050,
+    "file": "pc3_raw.csv",
+    "sha256": "57247b37488a68040c75a8b1246f0b9235c170f1ff21f77e29c63c418dc4c7da",
+    "url": "https://www.openml.org/d/1050"
+  },
+  "downloaded_at_utc": "2026-12-08T23:22:27.943859+00:00"
+}

@@ -1,0 +1,11 @@
+,pc1,pc3
+N,1109,1563
+missing_cells,0,0
+exact_duplicate_rows,155,132
+conflicting_feature_groups,6,4
+non_integer_loc,1,0
+loc_lt_loc_code,1,0
+vg_gt_loc_plus1,7,7
+halstead_v_zero_with_n_pos,9,14
+b_not_v_over_3000,2,0
+branch_not_2vg_minus1,98,119
