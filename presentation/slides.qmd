@@ -2,7 +2,8 @@
 title: "У NASA `pc1` зв'язок складності `v(G)` з дефектами зникає після контролю розміру `loc`, але частково зберігається на `pc3`"
 subtitle: "Реплікація Menzies et al. (2007): переаналіз OLS (HC3) + розширення"
 author: "Федюшко Арсеній · АтаВДвR-11"
-date: "09.12.2026"
+date: "2026-12-09"
+date-format: "DD.MM.YYYY"
 format:
   revealjs:
     width: 1280
@@ -32,6 +33,17 @@ TAB = Path("../outputs/tables")
 ACCENT = "#D62728"   # виключно для v(G)
 GREY = "#7F7F7F"     # контрольні змінні / порівняння
 LIGHT_GREY = "#B8B8B8"
+
+from IPython.display import HTML, display
+
+_PLOTLY_LOADED = False
+
+def show_fig(fig):
+    global _PLOTLY_LOADED
+    html = fig.to_html(full_html=False, include_plotlyjs="cdn" if not _PLOTLY_LOADED else False,
+                       config={"displayModeBar": False, "responsive": True})
+    _PLOTLY_LOADED = True
+    display(HTML(html))
 
 def base_layout(fig, title=None, height=440):
     fig.update_layout(
@@ -194,7 +206,7 @@ base_layout(fig, height=420)
 fig.update_layout(barmode="group", yaxis_title="Середнє значення метрики",
                   legend=dict(orientation="h", y=1.12, x=0.0, font=dict(size=20)))
 fig.update_yaxes(range=[0, 68])
-fig.show()
+show_fig(fig)
 ```
 
 ::: {.takeaway}
@@ -270,7 +282,7 @@ base_layout(fig, height=415)
 fig.update_layout(xaxis_title="Δ ймовірності дефекту на +1 SD предиктора (в.п., 95% ДІ HC3)",
                   legend=dict(orientation="h", y=1.13, x=0.0, font=dict(size=20)),
                   margin=dict(l=140, r=40, t=35, b=55))
-fig.show()
+show_fig(fig)
 ```
 
 ::: {.takeaway}
@@ -324,7 +336,7 @@ base_layout(fig, height=415)
 fig.update_layout(xaxis_title="Δ ймовірності дефекту на +1 SD v(G) або log(v(G)) (в.п., 95% ДІ)",
                   legend=dict(orientation="h", y=1.13, x=0.0, font=dict(size=20)),
                   margin=dict(l=290, r=40, t=35, b=55))
-fig.show()
+show_fig(fig)
 ```
 
 ::: {.takeaway}
@@ -362,7 +374,7 @@ fig.add_vline(x=0, line_color="#111827", line_dash="dash", line_width=2)
 base_layout(fig, height=400)
 fig.update_layout(xaxis_title="Коефіцієнт при перемішаній v(G) у Моделі 3 (в.п.)",
                   yaxis_title="Кількість ітерацій", showlegend=False)
-fig.show()
+show_fig(fig)
 ```
 
 ::: {.takeaway}
@@ -445,7 +457,7 @@ fig.add_vline(x=10, line_dash="dash", line_width=3, line_color=ACCENT, annotatio
 base_layout(fig, height=430)
 fig.update_layout(xaxis_title="Variance Inflation Factor (VIF)", xaxis_range=[0, 82],
                   margin=dict(l=170, r=40, t=35, b=55))
-fig.show()
+show_fig(fig)
 ```
 
 ::: {.source-line}
@@ -484,7 +496,7 @@ fig.add_trace(go.Bar(x=ml["short"], y=ml["pr_auc_mean"], name="PR-AUC (baseline=
 base_layout(fig, height=415)
 fig.update_layout(barmode="group", yaxis_title="Середня метрика (5-fold CV)", yaxis_range=[0, 1.02],
                   legend=dict(orientation="h", y=1.12, x=0.0, font=dict(size=20)))
-fig.show()
+show_fig(fig)
 ```
 
 ::: {.takeaway}
